@@ -4,10 +4,10 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-09090b?style=flat-square&labelColor=18181b&logo=googlechrome&logoColor=fafafa)](https://saikumargudelly.github.io/)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-09090b?style=flat-square&labelColor=18181b&logo=linkedin&logoColor=fafafa)](https://linkedin.com/in/saikumar-gudelly)&nbsp;
-[![Email](https://img.shields.io/badge/Email-gudellysaikumar@gmail.com-09090b?style=flat-square&labelColor=18181b&logo=gmail&logoColor=fafafa)](mailto:gudellysaikumar@gmail.com)&nbsp;
-[![Location](https://img.shields.io/badge/Hyderabad-India-09090b?style=flat-square&labelColor=18181b&logo=googlemaps&logoColor=fafafa)](#)
+<a href="https://saikumargudelly.is-a.dev/"><img src="./icons/badge-portfolio.svg" alt="Portfolio: saikumargudelly.is-a.dev" height="28" /></a>&nbsp;
+<a href="https://linkedin.com/in/saikumar-gudelly"><img src="./icons/badge-linkedin.svg" alt="LinkedIn" height="28" /></a>&nbsp;
+<a href="mailto:gudellysaikumar@gmail.com"><img src="./icons/badge-email.svg" alt="Email" height="28" /></a>&nbsp;
+<a href="#"><img src="./icons/badge-location.svg" alt="Hyderabad, IN" height="28" /></a>
 
 </div>
 
@@ -19,26 +19,26 @@ Techno-Functional Consultant with **4+ years** building enterprise Oracle integr
 
 | | |
 |---|---|
-| 💼 **Now** | Oracle OFSC & OIC Developer · Infosys / AEP |
-| 🏢 **Before** | Siebel CRM Developer · TCS / Canon Global |
-| 🤖 **Building** | AI agents, FastAPI A2A protocol, LLM apps |
-| 🎓 **Certified** | OCI 2024 Generative AI Professional · OCI Foundations |
+| <img src="./icons/now.svg" width="20" height="20" align="absmiddle" alt="Now" /> **Now** | Oracle OFSC & OIC Developer · Infosys / AEP |
+| <img src="./icons/before.svg" width="20" height="20" align="absmiddle" alt="Before" /> **Before** | Siebel CRM Developer · TCS / Canon Global |
+| <img src="./icons/building.svg" width="20" height="20" align="absmiddle" alt="Building" /> **Building** | AI agents, FastAPI A2A protocol, LLM apps |
+| <img src="./icons/certified.svg" width="20" height="20" align="absmiddle" alt="Certified" /> **Certified** | OCI 2024 Generative AI Professional · OCI Foundations |
 
 ---
 
 ## Featured Work
 
-**Enterprise**
+<img src="./icons/enterprise.svg" width="18" height="18" align="absmiddle" alt="Enterprise" /> **Enterprise**
 
 - **[OFSC REST API Collection](https://github.com/saikumargudelly/ofsc-api-collection)** — 253 endpoints, 100% coverage of Oracle Field Service Cloud API (Release 26D)
 - **[Oracle Fusion REST API Collection](https://github.com/saikumargudelly/oracle-fusion-rest-api-collection)** — Oracle Fusion Cloud Apps Common Features REST API (Release 26C)
 - **[OFSC Plugin Template](https://github.com/saikumargudelly/oracle-field-service-plugin-template)** — Secure HTML5 plugin boilerplate with OAuth token caching, Redwood styling, and barcode scanner
 
-**Open Source**
+<img src="./icons/opensource.svg" width="18" height="18" align="absmiddle" alt="Open Source" /> **Open Source**
 
-- **[fastapi-a2a](https://github.com/saikumargudelly/fastapi-a2a)** ⭐ 2 — FastAPI plugin that turns any app into a compliant Agent-to-Agent node with one decorator
-- **[repodar](https://github.com/saikumargudelly/repodar)** ⭐ 2 — GitHub ecosystem radar with sustainability scores and LLM-generated analyst reports
-- **[chanakya-ai](https://github.com/saikumargudelly/chanakya-ai)** ⭐ 1 — AI financial wellness coach with personalized budgeting and emotional wellness tracking
+- **[fastapi-a2a](https://github.com/saikumargudelly/fastapi-a2a)** <img src="./icons/star.svg" width="13" height="13" align="absmiddle" alt="stars" /> `2` — FastAPI plugin that turns any app into a compliant Agent-to-Agent node with one decorator
+- **[repodar](https://github.com/saikumargudelly/repodar)** <img src="./icons/star.svg" width="13" height="13" align="absmiddle" alt="stars" /> `2` — GitHub ecosystem radar with sustainability scores and LLM-generated analyst reports
+- **[chanakya-ai](https://github.com/saikumargudelly/chanakya-ai)** <img src="./icons/star.svg" width="13" height="13" align="absmiddle" alt="stars" /> `1` — AI financial wellness coach with personalized budgeting and emotional wellness tracking
 
 ---
 
@@ -52,7 +52,7 @@ Techno-Functional Consultant with **4+ years** building enterprise Oracle integr
 
 ---
 
-## 📊 GitHub Stats
+## <img src="./icons/stats.svg" width="20" height="20" align="absmiddle" alt="Stats" /> GitHub Stats
 
 <div align="center">
 
