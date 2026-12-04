@@ -15,13 +15,13 @@
 
 ## About
 
-Techno-Functional Consultant with **4+ years** building enterprise Oracle integrations and field service solutions. Currently at **Infosys** serving **American Electric Power**. On the side, I build open-source AI tooling — agents, financial coaches, and developer utilities.
+**4+ years** engineering enterprise Oracle integrations (**OFSC**, **OIC**, **Siebel CRM**) across **Infosys** and **TCS**. Outside enterprise consulting, I write **Python** & **JavaScript** tooling for autonomous AI agent protocols and workflow automation.
 
 | | |
 |---|---|
-| <img src="./icons/now.svg" width="20" height="20" align="absmiddle" alt="Now" /> **Now** | Oracle OFSC & OIC Developer · Infosys / AEP |
-| <img src="./icons/before.svg" width="20" height="20" align="absmiddle" alt="Before" /> **Before** | Siebel CRM Developer · TCS / Canon Global |
-| <img src="./icons/building.svg" width="20" height="20" align="absmiddle" alt="Building" /> **Building** | AI agents, FastAPI A2A protocol, LLM apps |
+| <img src="./icons/now.svg" width="20" height="20" align="absmiddle" alt="Now" /> **Now** | Oracle OFSC & Siebel Developer @ Infosys · American Electric Power |
+| <img src="./icons/before.svg" width="20" height="20" align="absmiddle" alt="Before" /> **Before** | Siebel CRM Developer & Support Engineer @ TCS · Canon Global |
+| <img src="./icons/building.svg" width="20" height="20" align="absmiddle" alt="Building" /> **Building** | Autonomous AI agent protocols, FastAPI A2A & workflow automation |
 | <img src="./icons/certified.svg" width="20" height="20" align="absmiddle" alt="Certified" /> **Certified** | OCI 2024 Generative AI Professional · OCI Foundations |
 
 ---
@@ -30,25 +30,31 @@ Techno-Functional Consultant with **4+ years** building enterprise Oracle integr
 
 <img src="./icons/enterprise.svg" width="18" height="18" align="absmiddle" alt="Enterprise" /> **Enterprise**
 
-- **[OFSC REST API Collection](https://github.com/saikumargudelly/ofsc-api-collection)** — 253 endpoints, 100% coverage of Oracle Field Service Cloud API (Release 26D)
-- **[Oracle Fusion REST API Collection](https://github.com/saikumargudelly/oracle-fusion-rest-api-collection)** — Oracle Fusion Cloud Apps Common Features REST API (Release 26C)
-- **[OFSC Plugin Template](https://github.com/saikumargudelly/oracle-field-service-plugin-template)** — Secure HTML5 plugin boilerplate with OAuth token caching, Redwood styling, and barcode scanner
+- **[OFSC Plugin Boilerplate](https://github.com/saikumargudelly/oracle-field-service-plugin-template)** — Production boilerplate for Oracle Field Service HTML5 plugins featuring parallel OAuth token caching for ERP/CX/OIC, Oracle Redwood design, and barcode scanner integration
+- **[OFSC REST API Toolkit](https://github.com/saikumargudelly/ofsc-api-collection)** — Production-grade Postman collection spanning 253 endpoints with 100% coverage of Oracle Field Service Cloud API (Release 26D) and automated OAuth token caching
+- **[Oracle Fusion Cloud API Suite](https://github.com/saikumargudelly/oracle-fusion-rest-api-collection)** — Comprehensive Postman API collection for Oracle Fusion Cloud Applications Common Features (Release 26C) spanning Cloud ERP, SCM, and HCM integrations
 
 <img src="./icons/opensource.svg" width="18" height="18" align="absmiddle" alt="Open Source" /> **Open Source**
 
-- **[fastapi-a2a](https://github.com/saikumargudelly/fastapi-a2a)** <img src="./icons/star.svg" width="13" height="13" align="absmiddle" alt="stars" /> `2` — FastAPI plugin that turns any app into a compliant Agent-to-Agent node with one decorator
-- **[repodar](https://github.com/saikumargudelly/repodar)** <img src="./icons/star.svg" width="13" height="13" align="absmiddle" alt="stars" /> `2` — GitHub ecosystem radar with sustainability scores and LLM-generated analyst reports
-- **[chanakya-ai](https://github.com/saikumargudelly/chanakya-ai)** <img src="./icons/star.svg" width="13" height="13" align="absmiddle" alt="stars" /> `1` — AI financial wellness coach with personalized budgeting and emotional wellness tracking
+- **[fastapi-a2a](https://github.com/saikumargudelly/fastapi-a2a)** <img src="./icons/star.svg" width="13" height="13" align="absmiddle" alt="stars" /> `2` — Lightweight Python library for exposing FastAPI services as Agent-to-Agent (A2A) protocol endpoints using a single decorator
+- **[repodar](https://github.com/saikumargudelly/repodar)** <img src="./icons/star.svg" width="13" height="13" align="absmiddle" alt="stars" /> `2` — GitHub repository intelligence web app tracking commit velocity, contributor activity, and maintenance health using Next.js, FastAPI, and PostgreSQL
+- **[chanakya-ai](https://github.com/saikumargudelly/chanakya-ai)** <img src="./icons/star.svg" width="13" height="13" align="absmiddle" alt="stars" /> `1` — Personal finance assistant built with Python, TypeScript, and OpenAI APIs for automated expense categorization, budgeting workflows, and spending summaries
 
 ---
 
 ## Stack
 
-**Oracle & Enterprise** &nbsp;`OFSC` `OIC` `Siebel CRM` `Siebel Tools` `Oracle ATP` `Oracle Visual Builder` `EAI`
+**Languages** &nbsp;`Python` `JavaScript` `TypeScript` `SQL` `Siebel eScript`
 
-**Engineering** &nbsp;`Python` `FastAPI` `TypeScript` `JavaScript` `Next.js` `REST` `SOAP`
+**Enterprise** &nbsp;`Oracle OFSC` `Oracle OIC` `Siebel CRM` `Oracle Visual Builder` `Oracle Redwood`
 
-**AI & Data** &nbsp;`LLM Integration` `AI Agents` `A2A Protocol` `PostgreSQL` `Redis`
+**Backend** &nbsp;`FastAPI` `Node.js` `PostgreSQL` `Redis` `Autonomous ATP DB`
+
+**Frontend** &nbsp;`Next.js` `React` `Tailwind CSS` `HTML5 / CSS3`
+
+**Integration & Infra** &nbsp;`REST / SOAP` `OAuth 2.0` `Postman` `Docker` `Git` `Vercel`
+
+**Workflow & AI** &nbsp;`Claude` `Cursor` `Gemini` `ChatGPT` `AI Agents (A2A)`
 
 ---
 
