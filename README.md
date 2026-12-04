@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="./banner.png?v=2" alt="Saikumar Gudelly" width="100%" />
+<img src="./banner.svg?v=1" alt="Saikumar Gudelly" width="100%" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-10b981?style=flat-square&logo=googlechrome&logoColor=white)](https://saikumargudelly.github.io/)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/saikumar-gudelly)&nbsp;
-[![Email](https://img.shields.io/badge/Email-gudellysaikumar@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gudellysaikumar@gmail.com)&nbsp;
-[![Location](https://img.shields.io/badge/Hyderabad-India-f59e0b?style=flat-square&logo=googlemaps&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-09090b?style=flat-square&labelColor=18181b&logo=googlechrome&logoColor=fafafa)](https://saikumargudelly.github.io/)&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-09090b?style=flat-square&labelColor=18181b&logo=linkedin&logoColor=fafafa)](https://linkedin.com/in/saikumar-gudelly)&nbsp;
+[![Email](https://img.shields.io/badge/Email-gudellysaikumar@gmail.com-09090b?style=flat-square&labelColor=18181b&logo=gmail&logoColor=fafafa)](mailto:gudellysaikumar@gmail.com)&nbsp;
+[![Location](https://img.shields.io/badge/Hyderabad-India-09090b?style=flat-square&labelColor=18181b&logo=googlemaps&logoColor=fafafa)](#)
 
 </div>
 
@@ -56,9 +56,9 @@ Techno-Functional Consultant with **4+ years** building enterprise Oracle integr
 
 <div align="center">
 
-<a href="https://github.com/saikumargudelly"><img width="49.6%" src="https://github-stats-extended.vercel.app/api?username=saikumargudelly&show_icons=true&theme=dark&hide_border=false&include_all_commits=true&count_private=true&card_width=440&hide_rank=true" alt="Saikumar's GitHub Stats" /></a>
-<a href="https://github.com/saikumargudelly"><img width="49.6%" src="https://github-readme-streak-stats.herokuapp.com/?user=saikumargudelly&theme=dark&hide_border=false&card_width=440" alt="Saikumar's GitHub Streak" /></a><br/>
-<a href="https://github.com/saikumargudelly"><img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=saikumargudelly&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact&card_width=890&langs_count=6" alt="Top Languages" /></a>
+<a href="https://github.com/saikumargudelly"><img width="49.6%" src="https://github-stats-extended.vercel.app/api?username=saikumargudelly&show_icons=true&hide_border=false&include_all_commits=true&count_private=true&card_width=440&hide_rank=true&bg_color=09090b&border_color=27272a&title_color=fafafa&text_color=a1a1aa&icon_color=fafafa" alt="Saikumar's GitHub Stats" /></a>
+<a href="https://github.com/saikumargudelly"><img width="49.6%" src="https://github-readme-streak-stats.herokuapp.com/?user=saikumargudelly&hide_border=false&card_width=440&background=09090b&border=27272a&stroke=27272a&ring=fafafa&fire=fafafa&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a" alt="Saikumar's GitHub Streak" /></a><br/>
+<a href="https://github.com/saikumargudelly"><img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=saikumargudelly&hide_border=false&include_all_commits=true&count_private=true&layout=compact&card_width=890&langs_count=6&bg_color=09090b&border_color=27272a&title_color=fafafa&text_color=a1a1aa" alt="Top Languages" /></a>
 
 </div>
 
